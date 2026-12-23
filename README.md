@@ -1,48 +1,44 @@
-👋 Hi, I'm Akshay Tripathi
+### Hi, I'm Akshay Tripathi
 
-I'm an undergraduate at the University of British Columbia pursuing a Combined Major in Science, focusing on Statistics, Environmental Science, and Physics. My work spans data science, environmental analytics, and operational analysis — building models and tools that turn complex data into actionable decisions.
+I'm a final-year undergraduate at the University of British Columbia studying Statistics, Physics, and Earth & Environmental Sciences (graduating May 2027). I build data pipelines, simulation and risk models, and applied software tools that turn messy physical and operational data into reliable systems.
 
-🌍 What I'm About
+Right now, I'm focused on **space, aerospace, robotics, Earth observation, and deep-tech** roles across Canada starting May 2027.
 
-I believe that rigorous, well-communicated analysis should be accessible to everyone — from policymakers to operations teams to researchers. That belief drives my projects, which sit at the intersection of climate science, data modeling, and real-world decision support.
+---
 
-I specialize in:
-- Data analytics using Python, SQL, Power BI, Tableau, and Excel
-- Environmental modeling for carbon monitoring, ecological risk, and lifecycle frameworks
-- Operational analysis including capacity assessment, TCO modeling, and process improvement
-- Scientific research and literature synthesis for climate and sustainability policy support
+### Selected Work & Projects
 
-🔬 Featured Projects
+* **[To Land or Not to Land](https://github.com/akshay4380/to-land-or-not-to-land-) (NASA Space Apps Challenge 2026)** | [Live Demo](https://to-land-or-not-to-land.vercel.app/)
+  Interactive 3D WebGL lunar South Pole landing site risk assessment platform built with NASA LRO LOLA, Moon Trek WAC, and JPL Horizons datasets. Contributed physics and UI updates including orbital libration periods, grazing Earth line-of-sight risk tiers, and coordinate standardization.
+* **Warehouse Robotics Routing (Amazon Robotics Hackathon, 9th Place)**
+  Python routing algorithms for autonomous warehouse drive units focused on minimizing path collisions and transit bottlenecks under dynamic task constraints.
+* **[Computer Vision PoC](https://github.com/akshay4380/computer-vision-poc)**
+  OpenCV object detection pipeline comparing edge vs. cloud architectures on latency, accuracy, and cost across 50+ simulated camera feeds.
+* **[Statistical Pipeline Modernization PoC](https://github.com/akshay4380/statistical-pipeline-modernization-poc)**
+  Translating legacy R analytical workflows into modular, reproducible Python pipelines.
+* **[Forest Restoration Risk Model](https://github.com/akshay4380/forest-restoration-risk-model)**
+  Geospatial vulnerability scoring in Python using rainfall, slope, and erosion metrics.
+* **[Carbon MRV Benchmarking](https://github.com/akshay4380/carbon-mrv-benchmarking)**
+  Methodology comparison of monitoring, reporting, and verification frameworks across major carbon programs.
 
-Forest Restoration Risk Scoring Model
-- A Python-based tool to quantify environmental vulnerability across reforestation sites using rainfall, slope, and erosion metrics. Built to support risk-aware decision-making in conservation planning.
+*(Additional work in operational capacity modeling, clinical data pipelines, and product funnel analysis is available across my repositories.)*
 
-Carbon MRV Benchmarking
-- A literature review and impact framework comparison exploring how monitoring, reporting, and verification methods vary across carbon programs (Verra, Gold Standard, REDD+, Plan Vivo). Synthesizes key insights to support methodological harmonization.
+---
 
-Computer Vision PoC — Operational Use Case Pipeline
-- A proof-of-concept pipeline for object detection across simulated terminal camera feeds. Benchmarks edge vs. cloud deployment architectures on accuracy, latency, and cost, and produces a risk-scored implementation roadmap.
+### Tech Stack
 
-Curbside Capacity & Flow Assessment
-- A GIS-informed capacity analysis of curbside zones across a simulated three-level terminal. Identifies peak-period constraints, accessibility compliance gaps, and delivers prioritized program improvement recommendations.
+* **Languages:** Python, SQL (PostgreSQL), R, TypeScript, Embedded C
+* **Data & ML:** Pandas, NumPy, Scikit-learn, OpenCV, Matplotlib, Seaborn, Plotly, Folium
+* **Cloud & Data Engineering:** Snowflake, Databricks, dbt, Airflow, AWS, Docker, Git/GitHub, JupyterHub
+* **BI & Analytics:** Power BI, Tableau, Excel (Advanced), A/B & Hypothesis Testing
 
-Fleet Lifecycle Cost Analysis Model
-- A TCO model evaluating replacement vs. sustainment strategies across a simulated fleet of 22 assets. Models maintenance cost trajectories and reliability degradation to identify optimal renewal timing.
+---
 
-Website Funnel & Clickstream Analysis
-- End-to-end funnel analysis identifying drop-off points and behavioural patterns across a simulated user journey. Built to surface actionable conversion insights for commercial decision-making.
+### Outside of Code
 
-🛠 Technical Stack
+* **Digital Platform & Research Assistant** at Vancouver Coastal Health / UBC Medicine (NexGen REACHOUT virtual care platform)
+* **Observation Team Member** at the UBC Astronomy Club (telescope calibration, deep-sky viewing nights, optical instrumentation)
 
-Languages & Tools: Python, SQL, R, Power BI, Tableau, Snowflake, Databricks, AWS, Excel
-Libraries: pandas, scikit-learn, NumPy, Matplotlib, Seaborn, Folium, Plotly
-Concepts: Carbon MRV, Lifecycle Analysis, GIS Mapping, Predictive Modeling, TCO Analysis, Competitive Intelligence
-Collaboration: GitHub, JupyterHub, Slack, OneDrive
+Always open to connecting with teams working on space tech, Earth observation, robotics, scientific computing, or data engineering.
 
-📚 Currently Exploring
-
-- Spatial data pipelines for environmental and operational applications
-- Integrating AI-assisted mapping into climate and infrastructure tools
-- Building clear, stakeholder-ready documentation for open-access analysis
-
-💡 I'm always interested in collaborating with others working in climate tech, environmental data science, operations analytics, or sustainability research. Feel free to reach out or explore my pinned projects!
+[LinkedIn](https://www.linkedin.com/in/akshay-tripathi-85670a1a9) | [Email](mailto:akshaytripathi2341@gmail.com)
